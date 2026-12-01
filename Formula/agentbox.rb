@@ -1,8 +1,8 @@
 class Agentbox < Formula
   desc "Profiles, scoped credentials and host tools for AI agents in Docker Sandboxes"
   homepage "https://github.com/sedurCode/agentbox"
-  url "https://github.com/sedurCode/agentbox/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "cdcedd5ace9d31674a83cc64b481acccb8e5467581b06baf329b2998b02f18ca"
+  url "https://github.com/sedurCode/agentbox/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "d2b6086906c34c6b1f9168d771d17c01da28be4c72108927c2cf79d5ca4aa714"
   license "AGPL-3.0-only"
 
   livecheck do
